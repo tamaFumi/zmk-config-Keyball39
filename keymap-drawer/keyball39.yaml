@@ -134,7 +134,7 @@ layers:
   - $$mdi:apple-keyboard-control$$
   - $$mdi:apple-keyboard-shift$$
   - $$mdi:apple-keyboard-option$$
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - KP EQUAL
   - {t: ']', s: '}'}
   - {t: \, s: '|'}
   - {t: '[', s: '{'}
